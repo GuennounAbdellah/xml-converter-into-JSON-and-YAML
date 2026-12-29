@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="personne">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="nom" type="xs:string"/>
+                <xs:element name="titre" type="xs:string"/>
+                <xs:element name="fonction" type="xs:string"/>
+            </xs:sequence>
+            <xs:attribute name="datenaissance" type="xs:date"/>
+            <xs:attribute name="poids" type="xs:integer"/>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<personne id="1">
+    <nom>Salim</nom>
+    <tel>0611</tel>
+    <tel>0622</tel>
+    <note lang="fr">Bonjour</note>
+</personne>

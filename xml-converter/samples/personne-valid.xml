@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<personne datenaissance="1980-10-10" poids="65">
+    <nom>Salim</nom>
+    <titre>Mr.</titre>
+    <fonction>Policier</fonction>
+</personne>
