@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XML to JSON / YAML Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>XML to JSON / YAML</h1>
+    <p>Your XML is checked against your XSD first, then converted.</p>
+</header>
+
+<main>
+    <form id="converter" autocomplete="off">
+        <fieldset>
+            <legend>Input method</legend>
+            <label><input type="radio" name="mode" id="mode-text" checked> Paste text</label>
+            <label><input type="radio" name="mode" id="mode-files"> Upload files</label>
+        </fieldset>
+
+        <div class="panel panel-text">
+            <label for="xml-text">XML document</label>
+            <textarea id="xml-text" rows="10" spellcheck="false"></textarea>
+            <label for="xsd-text">XSD schema</label>
+            <textarea id="xsd-text" rows="10" spellcheck="false"></textarea>
+        </div>
+
+        <div class="panel panel-files">
+            <label for="xml-file">XML file</label>
+            <input type="file" id="xml-file" accept=".xml">
+            <label for="xsd-file">XSD file</label>
+            <input type="file" id="xsd-file" accept=".xsd">
+        </div>
+
+        <div class="actions">
+            <label for="format">Output format</label>
+            <select id="format">
+                <option value="json">JSON</option>
+                <option value="yaml">YAML</option>
+            </select>
+            <button type="button" id="convert" class="primary">Convert</button>
+        </div>
+    </form>
+
+    <section>
+        <h2>Result</h2>
+        <div id="errors" role="alert" hidden></div>
+        <pre id="output" tabindex="0" data-empty="The converted document will appear here."></pre>
+        <div class="actions">
+            <button type="button" id="copy" disabled>Copy</button>
+            <button type="button" id="download" disabled>Download</button>
+        </div>
+    </section>
+</main>
+</body>
+</html>
